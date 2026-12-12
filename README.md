@@ -142,3 +142,7 @@ docs/               API reference and operations runbook
 - Both webhooks need a Header Auth credential, and intake and agent traffic use different secrets. The intake endpoint is meant for a trusted backend such as your support form server, not for direct calls from browsers.
 - All SQL uses bound parameters. Workflow exports contain no credentials, and secrets live in n8n credentials or `.env`, which is git-ignored.
 - The optional application role can run the workflows but cannot change routing, pause queues or redrive notices.
+
+## License
+
+[MIT](LICENSE)
